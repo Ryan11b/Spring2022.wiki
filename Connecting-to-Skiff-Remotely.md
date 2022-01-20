@@ -25,8 +25,16 @@
 
 * The credentials that we use in order to access our workstation is different then those that we used to access VMware Horizon. Make sure that you are using Cyber.local credentials and not Champlain credentials.
 * It's also important that we make sure that the username field reflects that we are trying to access the cyber domain and not champlain. We do this by having cyber\ before our username, so in my case my username would look like cyber\ryan.harvey
+* The computer field is our workstations IP address
  
 ![remote2](https://user-images.githubusercontent.com/78172218/150416022-3d91cf54-da68-4ae1-993a-72f8d50beec9.JPG)
 
+* Now we use our CYBER credentials to access our workstation
+
 ![remote 3](https://user-images.githubusercontent.com/78172218/150416030-c360a202-ed17-4734-8b58-eb9e49d5f1b9.JPG)
+
+* After successful login you should be looking something like this 
+
+![VM PROOF2](https://user-images.githubusercontent.com/78172218/150416960-c9230b3f-6e73-4579-b2d0-f5174720dce5.JPG)
+
 
