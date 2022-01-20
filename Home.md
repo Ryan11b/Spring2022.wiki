@@ -3,6 +3,6 @@
 [[Accessing the Course Textbook]]
 
 
-# Reading Journals
+## Reading Journals
 
 [[Journals]]
