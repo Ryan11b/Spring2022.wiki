@@ -1,4 +1,4 @@
-## Today we used VMware Horizon to connect to a virtual machine inside Champlains network in order to remote dekstop into a physical system in the cyber.local domain.
+## Today we used VMware Horizon to connect to a virtual machine inside Champlains network in order to remote dekstop into a physical system in the cyber.local domain. I personally didn't run into any problems with this lab, I've done similar things in other classes so the concept wasn't new to me. I made a detailed guide on how to access everything again in the future and tried to add some things in there that I saw other people were struggling with in the chat in class. 
 
 **Accessing Viewportal**
 
