@@ -1,4 +1,4 @@
-Today we used VMware Horizon to connect to a virtual machine inside Champlains network in order to remote dekstop into a physical system in the cyber.local domain.
+## Today we used VMware Horizon to connect to a virtual machine inside Champlains network in order to remote dekstop into a physical system in the cyber.local domain.
 
 **Accessing Viewportal**
 
@@ -12,3 +12,9 @@ Today we used VMware Horizon to connect to a virtual machine inside Champlains n
 * You should now be logged into a virtual windows system inside of champlain's network
 
 **Connecting to our Skiff Workstations**
+
+* We were assigned skiff workstations by their hostnames, but in order to access the workstation via remote desktop we need to know its IP address
+* In order to find the IP address we can simply ping the hostname. 
+* ```ping skiff100-05.cyber.local```
+
+![ping](https://user-images.githubusercontent.com/78172218/150415690-9fb3b4f4-67c9-450f-9b64-82397628dcc9.JPG)
