@@ -3,6 +3,6 @@
 [[Accessing the Course Textbook]]
 
 
-# Python Programming
+# Reading Journals
 
 [[Journals]]
