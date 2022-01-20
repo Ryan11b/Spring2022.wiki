@@ -6,3 +6,7 @@
 ## Reading Journals
 
 [[Journals]]
+
+## Tech Journals
+
+[[Tech Journals]]
