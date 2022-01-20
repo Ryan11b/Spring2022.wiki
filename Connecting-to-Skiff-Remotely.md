@@ -14,7 +14,19 @@
 **Connecting to our Skiff Workstations**
 
 * We were assigned skiff workstations by their hostnames, but in order to access the workstation via remote desktop we need to know its IP address
-* In order to find the IP address we can simply ping the hostname. 
+* In order to find the IP address we can simply ping the hostname 
 * ```ping skiff100-05.cyber.local```
 
 ![ping](https://user-images.githubusercontent.com/78172218/150415690-9fb3b4f4-67c9-450f-9b64-82397628dcc9.JPG)
+
+* Now that we have our IP address we can use Remote Desktop Connection to access our workstation
+
+![remote1](https://user-images.githubusercontent.com/78172218/150415962-e0e684a1-1d08-47ba-8ab6-72d5175863a6.JPG)
+
+* The credentials that we use in order to access our workstation is different then those that we used to access VMware Horizon. Make sure that you are using Cyber.local credentials and not Champlain credentials.
+* It's also important that we make sure that the username field reflects that we are trying to access the cyber domain and not champlain. We do this by having cyber\ before our username, so in my case my username would look like cyber\ryan.harvey
+ 
+![remote2](https://user-images.githubusercontent.com/78172218/150416022-3d91cf54-da68-4ae1-993a-72f8d50beec9.JPG)
+
+![remote 3](https://user-images.githubusercontent.com/78172218/150416030-c360a202-ed17-4734-8b58-eb9e49d5f1b9.JPG)
+
