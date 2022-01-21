@@ -14,7 +14,7 @@ A 32 bit word has 32 digits, with the left most bit or digit being the most impo
 These words are split into two categories, signed and unsigned. Unsigned words or numbers are always positive, while signed numbers could be either positive or negative. When the CPU is reading the bits, the left most bit is what identifies the number as being negative or positive. A "1" in the left most space determines that the number is negative and is also known as a "sign bit".
 
 ## ???
-I'm struggling to understand Zero Extension and Sign Extension. It seems like zero extension is translating different word bit lengths by backfilling 0's to accomodate for the new bit length. I do not understand the sign extension at all.
+I'm struggling to understand Zero Extension and Sign Extension. It seems like zero extension is translating different word bit lengths by backfilling 0's to accommodate for the new bit length. I do not understand the sign extension at all.
 
 ## Thoughts
 
