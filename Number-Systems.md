@@ -4,7 +4,7 @@ There are a lot of different number systems used, each serve their own purpose. 
 
 There are other commonly used number systems that use a different base number of digits to represent the same number. The most common is probably binary. Binary only uses two digits (Base 2), (0-1), to represent all numbers. In base 10 each digit is based on a multiple of 10 where as binaries positional notation is based on multiples of 2. For each number system the value of each number place is different and thats what identifies its base. Base 10, multiples of 10. (1,10,100,1000). Base 2, multiples of 2 (1,2,4,8,16,32,64,128)
 
-In base 10 the number 132 means there is one 100s, three 10s, and two 1s. In binary, the number 132 is written as 010000100, which means there are one 128, and one 4, which equals 132. This concept carries over and applies to all number systems, including those like hexadecimal which includes letters that represent numbers.
+In base 10 the number 132 means there is one 100's, three 10's, and two 1's. In binary, the number 132 is written as 010000100, which means there are one 128, and one 4, which equals 132. This concept carries over and applies to all number systems, including those like hexadecimal which includes letters that represent numbers.
 
 ## Signed and Unsigned Numbers ???
 
@@ -16,7 +16,17 @@ These words are split into two categories, signed and unsigned. Unsigned words o
 ## ???
 I'm struggling to understand Zero Extension and Sign Extension. It seems like zero extension is translating different word bit lengths by backfilling 0's to accomodate for the new bit length. I do not understand the sign extension at all.
 
+## Thoughts
 
+I orignally was pretty confused when reading about the number systems outside of base 10. I'm not sure if it was the specific reading or what, but I felt like it was hard to digest. I think the chart that shows the numbers broken down in the video explaining binary is what made everything make sense to me. It's hard for me to read about numbers and understand what's going on, it's much easier to see it and have it click that way. After I saw the chart I was fine, it made the other number systems make sense, once you understand the concept it isn't as hard to apply it to the other systems. Signed and unsigned numbers were a little weird, there are definitely still concepts in that reading that I dont understand, I mentioned them above. 
 
+### Sources 
 
+**Bases and Positional Notation**
+* https://medium.com/coderscorner/number-systems-decimal-binary-octal-and-hexadecimal-5e567e55ab28
+* https://medium.com/coderscorner/hexadecimal-notation-c696eb32328a
+* https://www.youtube.com/watch?v=LpuPe81bc2w&ab_channel=Techquickie
 
+**Signed and Unsigned Numbers**
+* https://medium.com/coderscorner/signed-and-unsigned-numbers-c8cdc54bff87
+* https://www.youtube.com/watch?v=lP4xtbFgmhQ&ab_channel=VirtualMemory
