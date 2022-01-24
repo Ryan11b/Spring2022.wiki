@@ -1,2 +1,5 @@
 # Week 1
 [[Connecting to Skiff Remotely]]
+
+# Week 2
+[[Creating a VM]]
