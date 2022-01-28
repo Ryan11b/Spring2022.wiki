@@ -2,5 +2,5 @@
 [[Connecting to Skiff Remotely]]
 
 # Week 2
-[[Creating a VM]]
-[[Data Types and Conversions]]
+* [[Creating a VM]]
+* [[Data Types and Conversions]]
