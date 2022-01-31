@@ -4,3 +4,6 @@
 # Week 2
 * [[Creating a VM]]
 * [[Data Types and Conversions]]
+
+# Week 3
+* [[CPU Lab]]
