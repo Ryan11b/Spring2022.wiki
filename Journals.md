@@ -6,3 +6,5 @@
 ## Week 2
 [[CPU]]
 
+## Week 3
+[[Memory]]
