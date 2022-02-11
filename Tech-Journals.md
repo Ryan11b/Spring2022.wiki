@@ -7,3 +7,6 @@
 
 # Week 3
 * [[CPU Lab]]
+
+# Week 4
+* [[CPU Hardware and Processes Labs]]
