@@ -16,4 +16,10 @@ We also could see things like the process ID (PID). I've been exposed to this in
 ![tid](https://user-images.githubusercontent.com/78172218/153612363-4aab201d-da20-4d6f-bbc1-91cf621bcde0.JPG)
 
 
-Each thread has whats called a stack, which is a block of memory where the thread manages its program contents.
+Each thread has whats called a stack, which is a block of memory where the thread manages its program contents. Stacks use what's called a first-in firs-out memory allocation system.
+
+# Accessing Data in Memory
+
+This lab was really cool. We got to analyze an old memory dump using the program Volatility. This required us to have to navigate and create directories within the CMD prompt, which is something that I had already had experience with. We were able to see an entire process list with Volatility, which included PIDs like we saw in the previous lab. We could also see the number of handles for each process, which are open files or libraries required for the process to run. We were also able to get the full paths of each of the processes, which I imagine could be useful for actual digital forensic or security work. I'd guess that knowing what and where something came from would be really helpful in determining how it happened.
+
+A really cool part was seeing that the there were hashes of passwords stored in the memory because the PC hadn't been restarted inbetween log ins. We were able to see those with Volatility which was pretty neat.  
