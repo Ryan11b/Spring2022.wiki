@@ -16,4 +16,4 @@ We also could see things like the process ID (PID). I've been exposed to this in
 ![tid](https://user-images.githubusercontent.com/78172218/153612363-4aab201d-da20-4d6f-bbc1-91cf621bcde0.JPG)
 
 
-
+Each thread has whats called a stack, which is a block of memory where the thread manages its program contents.
