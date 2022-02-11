@@ -22,4 +22,6 @@ Each thread has whats called a stack, which is a block of memory where the threa
 
 This lab was really cool. We got to analyze an old memory dump using the program Volatility. This required us to have to navigate and create directories within the CMD prompt, which is something that I had already had experience with. We were able to see an entire process list with Volatility, which included PIDs like we saw in the previous lab. We could also see the number of handles for each process, which are open files or libraries required for the process to run. We were also able to get the full paths of each of the processes, which I imagine could be useful for actual digital forensic or security work. I'd guess that knowing what and where something came from would be really helpful in determining how it happened.
 
-A really cool part was seeing that the there were hashes of passwords stored in the memory because the PC hadn't been restarted inbetween log ins. We were able to see those with Volatility which was pretty neat.  
+A really cool part was seeing that the there were hashes of passwords stored in the memory because the PC hadn't been restarted inbetween log ins. We were able to see those with Volatility which was pretty neat. We also were able to extract a file from the memory using a procdump cmd. This could be useful in the future for analyzing malicious files.
+
+EX: '''vol.exe -f  xp-laptop-2005-07-04-1430.img procdump -D firefox/ -p PID'''
