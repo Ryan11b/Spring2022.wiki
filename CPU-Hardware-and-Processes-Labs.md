@@ -1,0 +1,8 @@
+# CPU Hardware Lab
+
+In this lab we took a closer look at Motherboard and CPU specs, as well as CPU utilization. We looked at our own processor's specs, compared processors used for different things, and dove into a technical manual for a CPU and motherboard. We also did our own research on a device and compared it to what we have seen so far.  
+One thing that I found interesting was really comparing different CPUs and seeing what the manufacturers focused on depending on the intended use for the CPU. Looking at the Xeon and Atom processors and seeing the clock speeds were similar, but the number of cores and threads on the Xeon processor were way higher than that of the atom CPU. So despite the clock rates being similar, the Xeon could process an insane amount of data at once compared to the Atom CPU. Which makes sense, because thats what it was designed for, and the Atom CPU is for smaller electronics where there isn't a need to process data of that magnitude. But just having that understanding of how the CPU works and being able to pick up on stuff like that by just seeing the specs is cool.
+
+# Exploring Processes Lab
+
+In this lab we used a program called process explorer to get a better look at processes and how applications are actually running and what they are doing behind the scenes. 
