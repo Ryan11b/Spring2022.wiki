@@ -24,4 +24,4 @@ This lab was really cool. We got to analyze an old memory dump using the program
 
 A really cool part was seeing that the there were hashes of passwords stored in the memory because the PC hadn't been restarted inbetween log ins. We were able to see those with Volatility which was pretty neat. We also were able to extract a file from the memory using a procdump cmd. This could be useful in the future for analyzing malicious files.
 
-EX: ''' vol.exe -f  xp-laptop-2005-07-04-1430.img procdump -D firefox/ -p PID '''
+EX: ``` vol.exe -f  xp-laptop-2005-07-04-1430.img procdump -D firefox/ -p PID ```
