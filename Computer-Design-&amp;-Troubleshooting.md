@@ -1,0 +1,31 @@
+# Chapter 12
+
+**Computer System Design**
+
+When designing a computer it’s important to know what it’s going to be used for. The hardware that you choose in the system could vary drastically depending on its use. A system used for CAD/CAM would be built with different specs then one built for just normal business work, or one being used as a server. It’s important to know what each component of the PC does, so that you know what you will need to focus on depending on the task the system will be completing. This goes for things like the chipset as well, some have better use cases than others, so being cognizant of all these variables will help you in building something that is right for the job.
+
+**Troubleshooting**
+
+The main objective is to return the computer back in working order. There are a lot of different moving pieces within a system, so it can be difficult to figure out what exactly is causing the issue. Depending on what is going on, understanding how the system works and what each piece does can be a big help in determining why the system is failing. The reading mentions 6 steps that you should go through while in the process of troubleshooting and issue.
+
+
+**These are the 6 steps to logical troubleshooting**:
+
+1. **Identifying the problem**
+It can help to have the user demonstrate or re-create the problem they are describing, this can rule out user error)
+
+2. **Establishing a theory of probable cause**
+To determine probable cause its important to have witnessed the actual issue, this way you have a better idea as to what is actually going on. Understanding the boot process and POST done by the BIOS can be a big help when diagnosing hardware issues. 
+ 
+3. Testing the theory to determine the cause
+
+
+4. Establish a plan of action to resolve the problem and implement the solution
+
+5. Verify full system functionality and if applicable implementing preventative measures
+
+6. Document findings, actions, outcomes
+
+
+
+
