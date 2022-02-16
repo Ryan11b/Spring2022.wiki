@@ -12,12 +12,16 @@ The main objective is to return the computer back in working order. There are a 
 **These are the 6 steps to logical troubleshooting**:
 
 1. **Identifying the problem**
-It can help to have the user demonstrate or re-create the problem they are describing, this can rule out user error)
+
+* It can help to have the user demonstrate or re-create the problem they are describing, this can rule out user error)
 
 2. **Establishing a theory of probable cause**
-To determine probable cause its important to have witnessed the actual issue, this way you have a better idea as to what is actually going on. Understanding the boot process and POST done by the BIOS can be a big help when diagnosing hardware issues. 
+
+* To determine probable cause its important to have witnessed the actual issue, this way you have a better idea as to what is actually going on. Understanding the boot process and POST done by the BIOS can be a big help when diagnosing hardware issues. POST codes can provide a lot of information to help determine hardware malfunctions.
  
 3. Testing the theory to determine the cause
+
+* Once you have an idea of what the problem is it's time to test the theory, if the problem isn't what you anticipated, its time to reevaluate. 
 
 
 4. Establish a plan of action to resolve the problem and implement the solution
