@@ -35,7 +35,20 @@ The main objective is to return the computer back in working order. There are a 
 6. **Document findings, actions, outcomes**
 
 * Well documented problems and fixes can help you down the road (like the tech journals), they could also be used in an invoice if billing is necessary.
+ 
 
+**Basic Steps on Startup**
+
+Knowing and understanding how the BIOS functions on startup can be helpful in diagnosing hardware related issues. BIOS/EUEFI control the boot process of the system. Depending on the system, the way that BIOS communicates may be different. It may communicate with messages, beeps, or both.
+
+1. A power good signal is sent from the power supply.
+2. The CPU looks in BIOS for software.
+3. The CPU executes the POST (only audio errors available at this point).
+4. The computer assigns system resources to ports, devices, and adapters.
+5. The computer initializes video—a cursor appears.
+6. POST continues checking hardware.
+7. The computer looks for an operating system from the BIOS-specified boot order devices.
+8. The computer loads the operating system or halts with an error.
 
 
 
