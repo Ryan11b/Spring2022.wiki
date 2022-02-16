@@ -1,5 +1,9 @@
 # Chapter 12
 
+
+There was a lot of information in this chapter. A lot of it I've had experience with before doing my own research when building PC's in the past. Understanding the basic functions of all the components, what they are used for, and compatible with seem to be the foundation of the chapter. You need it to design a proper system and to troubleshoot problems within a system. 
+
+
 **Computer System Design**
 
 When designing a computer it’s important to know what it’s going to be used for. The hardware that you choose in the system could vary drastically depending on its use. A system used for CAD/CAM would be built with different specs then one built for just normal business work, or one being used as a server. It’s important to know what each component of the PC does, so that you know what you will need to focus on depending on the task the system will be completing. This goes for things like the chipset as well, some have better use cases than others, so being cognizant of all these variables will help you in building something that is right for the job.
@@ -39,7 +43,7 @@ The main objective is to return the computer back in working order. There are a 
 
 **Basic Steps on Startup**
 
-Knowing and understanding how the BIOS functions on startup can be helpful in diagnosing hardware related issues. BIOS/EUEFI control the boot process of the system. Depending on the system, the way that BIOS communicates may be different. It may communicate with messages, beeps, or both.
+Knowing and understanding how the BIOS functions on startup can be helpful in diagnosing hardware related issues. BIOS/EUEFI control the boot process of the system. Depending on the system, the way that BIOS communicates may be different. It may communicate with messages, beeps, or both. Knowing the documentation of the BIOS chip manufacturer is important for understanding your BIOS codes. 
 
 1. A power good signal is sent from the power supply.
 2. The CPU looks in BIOS for software.
@@ -50,5 +54,5 @@ Knowing and understanding how the BIOS functions on startup can be helpful in di
 7. The computer looks for an operating system from the BIOS-specified boot order devices.
 8. The computer loads the operating system or halts with an error.
 
-
+ 
 
