@@ -11,3 +11,6 @@
 
 ## Week 4
 [[Processes]]
+
+## Week 5
+[[Computer Design & Troubleshooting]]
