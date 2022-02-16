@@ -26,9 +26,15 @@ The main objective is to return the computer back in working order. There are a 
 
 4. Establish a plan of action to resolve the problem and implement the solution
 
+* The plan should take you through resolving the problem, as well as implementing a solution. Make sure you understand the problem before making a plan, so you don't waste time while trying to resolve it.
+
 5. Verify full system functionality and if applicable implementing preventative measures
 
+* It's importand not to assume the problem is fixed, fixing one thing can lead to problems somewhere else. Verifying that the system functions as intended under its normal circumstances is necessary before assuming the problem or problems are completely resolved.
+
 6. Document findings, actions, outcomes
+
+* Well documented problems and fixes can help you down the road (like the tech journals), they could also be used in an invoice if billing is necessary.
 
 
 
