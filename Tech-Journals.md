@@ -10,3 +10,6 @@
 
 # Week 4
 * [[CPU Hardware and Processes Labs]]
+
+# Week 5
+* [[RAID Lab]]
