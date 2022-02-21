@@ -13,3 +13,6 @@
 
 # Week 5
 * [[RAID Lab]]
+
+# Week 6
+* [[Drive Partitions]]
