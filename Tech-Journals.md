@@ -17,3 +17,4 @@
 # Week 6
 * [[Drive Partitions]]
 * [[Hardware - Build a PC]]
+* [[Picking Parts]]
