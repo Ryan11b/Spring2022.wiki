@@ -8,3 +8,4 @@ Some of the tools I wasn't exposed to previously:
 * ```du``` is the Disk Usage program. You can check the disk space usage for a specified directory and sub directories. 
 [Doc](https://docs.microsoft.com/en-us/sysinternals/downloads/du)
 * ```handle``` displays info on open handles for any process in the system. [Doc](https://docs.microsoft.com/en-us/sysinternals/downloads/handle)
+* ```psshutdown``` CMD line utility that can shutdown/reboot/logoff/lock a local or remote system. [Doc](https://docs.microsoft.com/en-us/sysinternals/downloads/psshutdown)
