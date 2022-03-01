@@ -18,3 +18,6 @@
 * [[Drive Partitions]]
 * [[Hardware - Build a PC]]
 * [[Picking Parts]]
+
+# Week 7
+* [[System Administration Utilities]]
