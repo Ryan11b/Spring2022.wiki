@@ -5,6 +5,6 @@ In this lab we worked with some of the tools within the SysInternal Suites. I lo
 Some of the tools I wasn't exposed to previously:
 
 * ```autoruns64``` Shows installed software that starts when windows loads. [Doc](https://docs.microsoft.com/en-us/sysinternals/downloads/autoruns)
-* ```du``` is the Disk Usage program. You can check the disk space usage for a specified directory and sub directories. [Doc]
-(https://docs.microsoft.com/en-us/sysinternals/downloads/du)
+* ```du``` is the Disk Usage program. You can check the disk space usage for a specified directory and sub directories. 
+[Doc](https://docs.microsoft.com/en-us/sysinternals/downloads/du)
 * ```handle``` displays info on open handles for any process in the system. [Doc](https://docs.microsoft.com/en-us/sysinternals/downloads/handle)
