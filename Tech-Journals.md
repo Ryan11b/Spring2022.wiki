@@ -22,3 +22,6 @@
 # Week 7
 * [[System Administration Utilities]]
 * [[Task Scheduler/Event Viewer]]
+
+# Week 8
+* [[Creating a Ubuntu VM]]
