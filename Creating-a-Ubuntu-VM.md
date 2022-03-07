@@ -1,0 +1,4 @@
+### In this lab we used oracle virtual box to create a Ubuntu VM. I had never used Oracle virtual box before, I've always used VMware. So the Oracle interface and VM set up were new to me. It was straight forward and similar to that of VMware. Just name the VM, allocate memory/disc space for it, and then spin up the iso file for the operating system. In this case we used Ubuntu. It was a very easy and straight forward process. The step by step lab guide can be found [here](https://docs.google.com/document/d/1ArNjXP8fNV4vXhNfyL-oiFb1yy8vByn1EVhAZzhRK2A/edit?usp=sharing). 
+
+* [Oracle VirtualBox](https://download.virtualbox.org/virtualbox/6.1.32/VirtualBox-6.1.32-149290-Win.exe)
+* [Ubuntu Download](https://ubuntu.com/download/desktop/thank-you?version=20.04.4&architecture=amd64)
