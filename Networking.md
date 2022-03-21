@@ -62,6 +62,11 @@ Subnet Masks are used to determine what part of the IP address represents the ne
 
 ![netmasks](https://user-images.githubusercontent.com/78172218/159344001-a16128bc-469d-4358-b690-8ca3fec00910.JPG)
 
+### **Network Troubleshooting**
+ 
+There are a lot of different tools at your disposal when it comes to troubleshooting network problems. Commands like ```ping``` can help identify connectivity issues, ```ipconfig``` or ```ifconfig``` (depending on the operating system) shows configuration and network details, ```tracert``` displays packet paths and latency on a network, ```nslookup``` allows you to see domain names and their associated IP addresses, and the ```net``` and ```netdom``` commands allow you to manage many aspects of your network or workstations. Knowing what tools you have to help diagnose problems is important for quickly resolving issues and maintaining network efficiency.
+
+
 
 
 
