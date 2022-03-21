@@ -32,4 +32,13 @@ The data being sent through the network is referred to by different names depend
 * Data Link Layer = Frame
 * Network Layer = Packet
 
+### **The TCP/IP Model**
+ 
+Transmission Control Protocol (TCP) and the Internet Protocol (IP) are the protocol suite used in networking today. A protocol suite is a group of protocols that work together, TCP/IP are both network protocols and are required for accessing the internet. TCP/IP aren’t the only protocols in the suite, there are many others. DHCP, FTP, HTTP are a few of the others that are also a part of the suite. The TCP/IP model has 4 layers which makes it easier to study and understand compared to the 7 layer OSI model.
+
+**Four Layer of TCP/IP Model**
+
+![TCPIPLAYER](https://user-images.githubusercontent.com/78172218/159337223-46544b2a-838e-4343-8434-a97f4ca8df2c.JPG)
+
+
 
