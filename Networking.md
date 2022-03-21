@@ -18,6 +18,7 @@ The star topology is the most commonly used topology in today’s networks. With
 ### **The OSI Model**
 
 The Open Systems Interconnect (OSI) model is a standard for information transfer across networks. It provides structure and rules for how the information is transferred. The model is broken down into 7 layers. The division of networking makes it easier for manufacturers to develop new technologies at a faster rate as well as allows for networking concepts to be taught more easily. 
+
 **The 7 Layers of the OSI Model**
 
 ![OSI Model](https://user-images.githubusercontent.com/78172218/159331156-588952ee-b6b2-4fd8-b2b8-624ccd7d3fc5.JPG)
