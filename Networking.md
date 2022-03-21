@@ -53,6 +53,16 @@ IP addresses can also be classified as either public or private. Private IPs are
 
 ![privateIP](https://user-images.githubusercontent.com/78172218/159340905-d2fdfd9c-e895-40ec-9998-3c88c65843a2.JPG)
 
+IP addresses have two major parts, the **network number** and the **host number**. The network number represents the network that the computer is on, all computers within the same network have the same network number. The host address represents the specific computer on the network. All computers on the same network have unique host numbers. The number of bits that represent these parts of the address depends on the class of IP address that is used.
+
+![networkhostnum](https://user-images.githubusercontent.com/78172218/159344032-87fbd2d4-14e2-49a3-b711-6f302ca0388c.JPG)
+
+
+Subnet Masks are used to determine what part of the IP address represents the network and which represent the host. They dictate where the network portion of the network ends and where the host portion begins. There are default subnet masks for the different IP classes, but they do not always follow the class boundaries. CIDR or classless inter-domain routing is used to allocate IP addresses based on the number of hosts that are needed for the network.
+
+![netmasks](https://user-images.githubusercontent.com/78172218/159344001-a16128bc-469d-4358-b690-8ca3fec00910.JPG)
+
+
 
 
 
