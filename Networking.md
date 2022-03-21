@@ -67,6 +67,20 @@ Subnet Masks are used to determine what part of the IP address represents the ne
 There are a lot of different tools at your disposal when it comes to troubleshooting network problems. Commands like ```ping``` can help identify connectivity issues, ```ipconfig``` or ```ifconfig``` (depending on the operating system) shows configuration and network details, ```tracert``` displays packet paths and latency on a network, ```nslookup``` allows you to see domain names and their associated IP addresses, and the ```net``` and ```netdom``` commands allow you to manage many aspects of your network or workstations. Knowing what tools you have to help diagnose problems is important for quickly resolving issues and maintaining network efficiency.
 
 
+### **Guiding Questions**
+
+**How would you classify Champlain's network (for example, is it a PAN, LAN, or WAN)? Justify your answer.**
+
+I would say that Champlain’s network is a large LAN. The network spans the entire campus, which is several buildings and in some cases a large distance, but I think the scale is too small to be considered a WAN.
+
+
+**Between the OSI and TCP/IP Model, which one seems more useful for describing networks? Justify your answer.**
+
+I think that the TCP/IP model is probably better than the OSI model when it comes to describing networks, as that is what its focus is. There are less layers to learn about (only 4) compared to the 7 in the OSI model. This makes it a bit easier to understand because there's less information to have to worry about.
+
+**Suppose a colleague came to you and said that they could not connect to a website. How might you use some or all of the network tools from this chapter to diagnose the problem?**
+
+If they didn’t have access to the internet we could maybe try using ipconfig /all and finding the default gateway and pinging it to see if it’s connected and responding. You could also ping the site and see if it responds, if it responds by pinging the IP and not the name then it is probably a DNS issue.  I guess you could also use tracert to follow the packet and see if and when it gets caught up in the process of traveling to its destination.
 
 
 
