@@ -14,3 +14,6 @@
 
 ## Week 5
 [[Computer Design & Troubleshooting]]
+
+## Week 8
+[[Networking]]
