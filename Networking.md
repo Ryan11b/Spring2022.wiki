@@ -40,5 +40,21 @@ Transmission Control Protocol (TCP) and the Internet Protocol (IP) are the proto
 
 ![TCPIPLAYER](https://user-images.githubusercontent.com/78172218/159337223-46544b2a-838e-4343-8434-a97f4ca8df2c.JPG)
 
+### **Network Addressing**
+
+There are different types of addressing, MAC and IP. A MAC address is associated with a physical device’s NIC and is a layer 2 physical address. It is a 48 bit number and it is unique for every device on a network. The first 24 bits of the MAC address represent the manufacturer of the device.
+ An IP address is a layer 3 address and is addressed in a much more organized way (dotted decimal notation). There are two types of IP addresses, IPv4 and IPv6. Within LANs IPv4 is the most common IP addressing, it is a 32 bit number that is used when multiple networks are connected or when accessing the internet. IPv4 addresses are separated into four sections known as octets, each section separated by a period and representing 8 bits. The numbers represented by the bits can be between 0-255.
+IPv6 addresses are 128 bits and in hexadecimal format. They are mainly used by corporate devices and by some ISPs. With limited IPv4 addresses, IPv6 will become more common as time goes on. Many network cards are assigned IPv6 addresses even if they aren’t used.
+There are different classes of IP addresses, A-E. Class A-C addresses are used by network devices. Class D addresses are used for multicasting, and Class E addresses are used for experimentation. To determine an IP addresses class all you have to do is look at the first octet of the address. 
+
+![ipclass](https://user-images.githubusercontent.com/78172218/159340897-94529b41-1d66-4804-9fb9-c7ac251b0582.JPG)
+
+IP addresses can also be classified as either public or private. Private IPs are not allowed to be transmitted across the internet, the ISP translates them to a public IP that is seen on the internet.
+
+![privateIP](https://user-images.githubusercontent.com/78172218/159340905-d2fdfd9c-e895-40ec-9998-3c88c65843a2.JPG)
+
+
+
+
 
 
