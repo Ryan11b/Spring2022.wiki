@@ -15,19 +15,20 @@ While using the command prompt it is important to track where you are when typin
 
 ### Moving Around From A Command Prompt
 
-The command ‘cd’ or change directory is the most common way to traverse directories within the command prompt. Going to a specific directory requires you to type the exact path of the directory after the command. Once inside of a directory, moving down one directory requires no backslash. Moving backwards a directory uses two periods after the cd cmd.
+The command ```cd``` or change directory is the most common way to traverse directories within the command prompt. Going to a specific directory requires you to type the exact path of the directory after the command. Once inside of a directory, moving down one directory requires no backslash. Moving backwards a directory uses two periods after the cd cmd.
 
 ### The MD and RD Commands
 
-The md command makes a directory wherever you are within the prompt. The rd command removes a directory or subdirectory, as long as there are no files within the directory.
-Two Useful Commands: Del and Type
+The ```md``` command makes a directory wherever you are within the prompt. The ```rd``` command removes a directory or subdirectory, as long as there are no files within the directory.
 
-The del or delete command is used to remove a file, unlike the rd command it cannot remove a directory. The type command displays the contents of .txt or .bat files. Using the ‘| more’ parameter with the type command allows you to more easily view the file, pressing the spacebar moves down the contents of the file one screen at a time.
+### Two Useful Commands: Del and Type
+
+The ```del``` or delete command is used to remove a file, unlike the ```rd``` command it cannot remove a directory. The ```type``` command displays the contents of .txt or .bat files. Using the ```| more``` parameter with the type command allows you to more easily view the file, pressing the spacebar moves down the contents of the file one screen at a time.
 
 
 ### Copying Files
 
-Depending on the situation there are several commands to use when copying files. The copy command simply copies a file. The xcopy command is used to copy and backup files or directories. The robocopy command allows you to fully copy a directory and all of its contents and attributes, including subdirectories and their contents. 
+Depending on the situation there are several commands to use when copying files. The ```copy``` command simply copies a file. The ```xcopy``` command is used to copy and backup files or directories. The ```robocopy``` command allows you to fully copy a directory and all of its contents and attributes, including subdirectories and their contents. 
 
 ### The Attrib Command
 
