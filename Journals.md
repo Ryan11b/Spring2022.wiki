@@ -17,3 +17,6 @@
 
 ## Week 8
 [[Networking]]
+
+## Week 10
+[[Scripting]]
