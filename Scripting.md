@@ -47,3 +47,8 @@ It is important to know your way around a CMD prompt because often they are requ
 ### Powershell
 
 Windows PowerShell is essentially a more powerful cmd prompt. You can execute commands with it or write scripts which are essentially a series of commands used to automate the completion of a task or tasks and execute the script using powershell.
+
+## CMD EXAMPLES
+![1](https://user-images.githubusercontent.com/78172218/160492919-1ae94116-9c5c-49be-8942-9f8daf81dabd.JPG)
+![2](https://user-images.githubusercontent.com/78172218/160492924-b8072865-a6b5-4b4d-bb55-ed51f2e2d49c.JPG)
+![3](https://user-images.githubusercontent.com/78172218/160492928-2f95a127-0a76-4c50-bc6b-385d046a30c6.JPG)
