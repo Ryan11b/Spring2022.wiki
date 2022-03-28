@@ -30,3 +30,6 @@
 # Week 10
 * [[Networking 1]]
 * [[Networking 2]]
+
+# Week 11
+* [[Scripting 1- Intro to PS]]
