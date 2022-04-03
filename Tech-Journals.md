@@ -33,3 +33,4 @@
 
 # Week 11
 * [[Scripting 1- Intro to PS]]
+* [[Scripting 2- Scripting in Linux]]
