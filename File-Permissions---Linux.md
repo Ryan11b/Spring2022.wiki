@@ -2,8 +2,17 @@
 
 In this lab we learned how to add and remove permissions to files in Linux as well as change the owner and group of the file.
 
+![readwrite](https://user-images.githubusercontent.com/78172218/164372099-4874d302-8329-474f-9f0f-d2a204632681.JPG)
+
+* 'd' indicates whether object is a directory or not
+* First rwx is User permission
+* Second rwx is Group permission
+* Third rwx is Anyone permission
+
+
+
 ### Commands
-* ```ls -l``` : Shows directory and permissions for User/Group/Anyone
+* ```ls -l``` : Shows whether or not object is a directory and permissions for User/Group/Anyone
 * ```chmod``` : Change Mode
 * ```chown``` : Change Owner
 * ```chgrp``` : Change Group
