@@ -10,5 +10,5 @@ In this instance, we were working with a zip file that was password protected. T
 
 Now that we have the hash of the file we can use it to crack the password for protected.zip. To do this we use the command:
 
-* john hashfile.txt
+* ```john``` EX: ```john hashfile.txt```
 
