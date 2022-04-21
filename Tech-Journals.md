@@ -37,3 +37,9 @@
 
 # Week 12
 * [[Virtual Machinery]]
+
+# Week 13
+* [[File Permissions - Linux]]
+
+# Week 14
+* [[Analyzing Network Traffic - Wireshark]]
