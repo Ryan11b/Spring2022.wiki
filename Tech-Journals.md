@@ -43,3 +43,4 @@
 
 # Week 14
 * [[Analyzing Network Traffic - Wireshark]]
+* [[Cracking Passwords - John]]
