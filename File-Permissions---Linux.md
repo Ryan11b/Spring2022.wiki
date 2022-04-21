@@ -3,7 +3,7 @@
 In this lab we learned how to add and remove permissions to files in Linux as well as change the owner and group of the file.
 
 ### Commands
-
+* ```ls -l``` : Shows directory and permissions for User/Group/Anyone
 * ```chmod``` : Change Mode
 * ```chown``` : Change Owner
 * ```chgrp``` : Change Group
